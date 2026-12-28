@@ -1,10 +1,11 @@
 # 2D-Quantum-Random-Walk-and-Shannon-Entropy-Visualizer
 <img width="1344" height="756" alt="download" src="https://github.com/user-attachments/assets/d8295cfa-2288-4c43-a580-2a3105d41f8a" />
+An ESP32-S31 project that simulates 2D particle diffusion using hardware noise, building on my earlier random number generator (QRNG).
 
 https://github.com/user-attachments/assets/a56cb295-b7ea-441f-8af5-2eafeb615aa7
 
 
-An ESP32-S31 project that simulates 2D particle diffusion using hardware noise, building on my earlier random number generator (QRNG).
+
 
 - **On-chip processing (ESP-IDF, C):** Reads hardware entropy using `bootloader_random_enable()` and `esp_random()`
 - **Bias removal:** A Von Neumann extractor filters bias from the raw bits
