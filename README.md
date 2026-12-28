@@ -1,9 +1,12 @@
 # 2D-Quantum-Random-Walk-and-Shannon-Entropy-Visualizer
 <img width="1344" height="756" alt="download" src="https://github.com/user-attachments/assets/d8295cfa-2288-4c43-a580-2a3105d41f8a" />
+________
 An ESP32-S31 project that simulates 2D particle diffusion using hardware noise, building on my earlier random number generator (QRNG).
+________
+
 
 https://github.com/user-attachments/assets/a56cb295-b7ea-441f-8af5-2eafeb615aa7
-
+________
 
 
 
