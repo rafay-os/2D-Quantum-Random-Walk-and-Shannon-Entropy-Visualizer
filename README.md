@@ -6,7 +6,7 @@
 
 
 
-An ESP32-S31 project that simulates 2D particle diffusion using hardware noise, building on my earlier random number generator (QRNG).
+- An ESP32-S31 project that simulates 2D particle diffusion using hardware noise, building on my earlier random number generator (QRNG).:**
 
 
 
